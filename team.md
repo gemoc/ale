@@ -9,17 +9,17 @@ ALE gathers the following members of the [DiverSE team](http://diverse.irisa.fr/
 the [SWAT team](https://www.cwi.nl/research-groups/software-analysis-and-transformation) ([CWI](https://www.cwi.nl), NL).
 
 * [Mathieu Acher](https://mathieuacher.com/), Professor, Inria and INSA Rennes, France
-* [Olivier Barais](https://olivier.barais.fr), Professor, Inria and Univ. Rennes 1, France
+* [Olivier Barais](https://olivier.barais.fr), Professor, Inria and Univ. Rennes, France
 * [Valentin Bourcier](https://bourcier.fr/en/), Post-doctoral researcher, Inria, France
 * [Arnaud Blouin](https://people.irisa.fr/Arnaud.Blouin/), Ass. Professor, Inria and INSA Rennes, France
-* **[Benoit Combemale](https://www.irit.fr/~Benoit.Combemale/), Professor, Inria and Univ. Rennes 1, France (Co-PI)**
+* **[Benoit Combemale](https://www.irit.fr/~Benoit.Combemale/), Professor, Inria and Univ. Rennes, France (Co-PI)**
 * [Jean-Baptiste Doderlein](https://perso.eleves.ens-rennes.fr/people/jean-baptiste.doderlein/), PhD Student, ENS & Univ. Rennes, France
-* [Théo Giraudet](https://blog.obeosoft.com/blogger/tgiraudet), PhD Student, Obeo and Univ. Rennes 1, France
+* [Hafiyyan Sayyid Fadhlillah](https://hafiyyansayy.id/), Post-doctoral researcher, Inria and Univ. Rennes, France
 * [Philemon Houdaille](#), PhD Student, CNRS, France
 * [Djamel E. Khelladi](http://people.irisa.fr/Djamel-Eddine.Khelladi/), Research Scientist, CNRS, France
 * [Quentin Perez](https://qperez.github.io/), Ass. Professor, Inria and INSA Rennes, France
-* [Riemer van Rozen](https://www.cwi.nl/people/riemer-van-rozen), Post-doctoral researcher, CWI, The Netherlands
 * **[Tijs van der Storm](http://homepages.cwi.nl/~storm/), Professor, CWI, The Netherlands (Co-PI)**
+* [Pierre Treton](https://pierretre.github.io/), PhD Student, Inria, France
 * [Jurgen Vinju](http://www.cwi.nl/~jurgenv), Professor, CWI, The Netherlands
 * [Didier Vojtisek](http://people.rennes.inria.fr/Didier.Vojtisek), Research Engineer, Inria, France
 
@@ -32,6 +32,8 @@ the [SWAT team](https://www.cwi.nl/research-groups/software-analysis-and-transfo
 
 ### Alumni:
 
+* [Théo Giraudet](https://blog.obeosoft.com/blogger/tgiraudet), PhD Student, Obeo and Univ. Rennes, France
+* [Riemer van Rozen](https://www.cwi.nl/people/riemer-van-rozen), Post-doctoral researcher, CWI, The Netherlands
 * [Gwendal Jouneaux](https://www.gwendal-jouneaux.fr/), PhD Student, Inria, France
 * [Chiara Relevat](#), PhD Student, Inria and Univ. Rennes 1, France
 * [Pierre Jeanjean](https://pjeanjean.github.io/), PhD Student, Inria, France
