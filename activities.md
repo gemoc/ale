@@ -12,7 +12,7 @@ order: 2
 
 ## Open Workshops
 
--	December 1, 2026: workshop on live, exploratory, and polyglot programming at Inria Rennes, FR
+-	December 1, 2026: [workshop on live, exploratory, and polyglot programming](https://notes.inria.fr/yawMLVDsSQibbBBhLPyLqA) at Inria Rennes, FR
 -	December 6-7, 2018: Workshop on tradeoff analysis at Inria Rennes, FR
 - June 11, 2018: [Workshop on Live Modeling (LIVE'18)](http://gemoc.org/ale/live18) at ENSEEIHT, FR
 
